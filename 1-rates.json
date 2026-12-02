@@ -103,12 +103,12 @@
       "silver999_kg": 227030
     }
   ],
-  "gold18_10g": 96205,
-  "gold18_10g_captured_at": "2026-12-02T04:34:25Z",
-  "gold22_10g": 117498,
-  "gold22_10g_captured_at": "2026-12-02T04:34:25Z",
-  "gold24_10g": 128273,
-  "gold24_10g_captured_at": "2026-12-02T04:34:25Z",
+  "gold18_10g": 96393,
+  "gold18_10g_captured_at": "2026-12-02T05:36:30Z",
+  "gold22_10g": 117728,
+  "gold22_10g_captured_at": "2026-12-02T05:36:30Z",
+  "gold24_10g": 128524,
+  "gold24_10g_captured_at": "2026-12-02T05:36:30Z",
   "gold995": 144337,
   "gold995_captured_at": "2026-11-11T03:33:21Z",
   "gold_995_with_gst": 144107,
@@ -130,13 +130,13 @@
     "silver999_kg": 201072
   },
   "publisher_mode": "dealer-public-v1",
-  "quote_timestamp": "2026-12-02T04:34:25Z",
+  "quote_timestamp": "2026-12-02T05:36:30Z",
   "retail_995": 144337,
   "retail_995_captured_at": "2026-11-11T03:33:21Z",
   "retail_999": 145337,
   "retail_999_captured_at": "2026-11-11T03:33:21Z",
-  "silver999_kg": 155790,
-  "silver999_kg_captured_at": "2026-12-02T04:34:25Z",
+  "silver999_kg": 156354,
+  "silver999_kg_captured_at": "2026-12-02T05:36:30Z",
   "silver_999_with_gst": 189811,
   "silver_999_with_gst_captured_at": "2026-10-30T06:34:02Z"
 }
