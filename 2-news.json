@@ -1,6 +1,33 @@
 {
-  "updated_at": "2026-12-04T09:28:06+05:30",
+  "updated_at": "2026-12-04T18:28:42+05:30",
   "items": [
+    {
+      "date": "2026-12-04",
+      "title_mr": "सोने-चांदी जोरदार घसरले: MCX चांदी ५.४६% खाली",
+      "body_mr": "मनीकंट्रोल, शुक्रवार ४ डिसेंबर, संध्याकाळी ४:४८ IST (भाव दुपारी ४:२३ पर्यंत): नफावसुली आणि मजबूत डॉलरमुळे सोने-चांदीत जोरदार विक्री झाली. MCX वर फेब्रुवारी सोने २.६४% घसरून प्रति १० ग्रॅम ₹१,२६,५१९ वर आणि चांदी ५.४६% घसरून प्रति किलो ₹१,५४,२१४ वर होती. आंतरराष्ट्रीय बाजारात स्पॉट सोने २.३७% घसरून सुमारे $३,६४९ प्रति औंस आणि कॉमेक्स चांदी $४३.४७ वर होती.",
+      "title_en": "Gold and silver fall sharply: MCX silver down 5.46%",
+      "body_en": "Moneycontrol, 4:48 PM IST, Friday 4 December (prices as of 4:23 PM): bullion saw heavy selling on profit-taking and a stronger dollar. On MCX, February gold was down 2.64% at Rs 1,26,519 per 10 grams and silver down 5.46% at Rs 1,54,214 per kg. Internationally, spot gold fell 2.37% to near $3,649 an ounce and silver was at $43.47.",
+      "source": "Moneycontrol",
+      "url": "https://www.moneycontrol.com/news/business/personal-finance/gold-falls-below-rs-1-25-lakh-silver-tumbles-over-5-as-stronger-dollar-fed-rate-outlook-weigh-14096226.html"
+    },
+    {
+      "date": "2026-12-04",
+      "title_mr": "दुपारी सोने सुमारे ३%, चांदी ५.६% घसरली",
+      "body_mr": "कॅपिटल मार्केट, शुक्रवार ४ डिसेंबर, दुपारी २:३७: अमेरिकेच्या रोजगार अहवालापूर्वीची नफावसुली आणि बिटकॉइन व इतर क्रिप्टोकरन्सीमधील विक्री यामुळे सोने-चांदीत मोठी घसरण झाली. MCX वर फेब्रुवारी सोने जवळपास ३% घसरून प्रति १० ग्रॅम ₹१,२६,६०८ वर आणि चांदी ५.६% घसरून प्रति किलो ₹१,५४,०३८ वर आली.",
+      "title_en": "Gold down about 3%, silver 5.6% lower by afternoon",
+      "body_en": "Capital Market, 2:37 PM IST, Friday 4 December: gold and silver fell sharply on profit-booking ahead of the US payrolls report and a fresh sell-off in Bitcoin and other cryptocurrencies. On MCX, February gold fell nearly 3% to Rs 1,26,608 per 10 grams and silver dropped 5.6% to Rs 1,54,038 per kg.",
+      "source": "Capital Market",
+      "url": "https://www.capitalmarket.com/markets/news/commodity-mid-session-news/gold-drops-3-silver-sinks-6-as-bitcoin-rout-and-fed-fears-rattle-markets/1753337"
+    },
+    {
+      "date": "2026-12-04",
+      "title_mr": "सकाळी सोने-चांदी नफावसुलीमुळे खाली उघडले",
+      "body_mr": "बिझनेस स्टँडर्ड, शुक्रवार ४ डिसेंबर, सकाळी १०:५४ IST: नफावसुलीमुळे सोने-चांदी घसरले. MCX वर फेब्रुवारी २०२७ सोने मागील बंद ₹१,२९,८१३ च्या तुलनेत ₹१,८९४ खाली ₹१,२७,९१९ वर उघडले. मार्च २०२७ चांदी मागील बंद ₹१,६३,१२४ च्या तुलनेत ₹४,२२४ खाली ₹१,५८,९०० वर उघडली. कॉमेक्स सोने $३,७३३.८० आणि चांदी $४५.०८ वर होती.",
+      "title_en": "Gold and silver open lower on profit-booking",
+      "body_en": "Business Standard, 10:54 AM IST, Friday 4 December: gold and silver fell on profit-booking. On MCX, the February 2027 gold contract opened Rs 1,894 lower at Rs 1,27,919 from a previous close of Rs 1,29,813. The March 2027 silver contract opened Rs 4,224 lower at Rs 1,58,900 from Rs 1,63,124. On Comex, gold was at $3,733.80 and silver at $45.08.",
+      "source": "Business Standard",
+      "url": "https://www.business-standard.com/markets/commodities/gold-silver-prices-retreat-from-higher-levels-amid-profit-booking-126120400258_1.html"
+    },
     {
       "date": "2026-12-04",
       "title_mr": "आजचे दिल्लीतील सोन्याचे भाव: २४ कॅरेट ₹१,३०,०९० (१० ग्रॅम)",
@@ -18,33 +45,6 @@
       "body_en": "Moneycontrol, 7:20 AM IST, Friday 4 December: gold held its gains as traders moved to haven assets after a sell-off in Bitcoin and other cryptocurrencies. Bullion traded near $3,735 an ounce.",
       "source": "Moneycontrol",
       "url": "https://www.moneycontrol.com/news/business/commodities/commodity-corner-oil-steadies-on-us-iran-tensions-gold-holds-gains-on-safe-haven-demand-14095538.html"
-    },
-    {
-      "date": "2026-12-03",
-      "title_mr": "गुरुवारी जोरदार तेजी: एमसीएक्सवर चांदी १,६२,४०० रुपयांवर",
-      "body_mr": "बिझनेस स्टँडर्ड, गुरुवार ३ डिसेंबर, सकाळी १०:१६ वाजता अद्ययावत: अमेरिकेतील तरलतेचा दबाव कमी झाल्याने सोने-चांदीत जोरदार पुनर्प्राप्ती झाली. एमसीएक्सवर फेब्रुवारी २०२७ सोने करार मागील बंद १,२७,०८४ रुपयांवरून ३०० रुपयांनी वधारून १,२७,३८४ रुपयांवर खुला आणि लेखनाच्या वेळी १,२७,७४७ रुपये प्रति १० ग्रॅमवर होता. मार्च २०२७ चांदी करार मागील बंद १,५८,४५८ रुपयांवरून २,६६५ रुपयांनी वधारून १,६१,१२३ रुपयांवर खुला आणि ३,९४२ रुपयांनी वाढून १,६२,४०० रुपये प्रति किलोवर होता. कॉमेक्सवर सोने वायदा मागील बंद ३,६७९.५० डॉलरवरून १४.९० डॉलर वाढून ३,६९४.४० डॉलरवर, तर चांदी १.२२ डॉलर वाढून ४५.९४ डॉलर प्रति औंसवर होती.",
-      "title_en": "Strong gains on Thursday: MCX silver at Rs 1,62,400",
-      "body_en": "Business Standard, updated 10:16 AM IST, Thursday 3 December: gold and silver staged a strong recovery as easing US liquidity pressure encouraged buying. On MCX, the February 2027 gold contract opened Rs 300 higher at Rs 1,27,384 from its previous close of Rs 1,27,084 and traded at Rs 1,27,747 per 10 grams at the time of writing. The March 2027 silver contract opened Rs 2,665 higher at Rs 1,61,123 from Rs 1,58,458 and was up Rs 3,942 at Rs 1,62,400 per kg. On Comex, gold futures were up $14.90 at $3,694.40 an ounce against a previous close of $3,679.50, and silver up $1.22 at $45.94.",
-      "source": "Business Standard",
-      "url": "https://www.business-standard.com/markets/commodities/gold-silver-stage-strong-recovery-as-us-liquidity-pressure-eases-126120300214_1.html"
-    },
-    {
-      "date": "2026-12-03",
-      "title_mr": "संध्याकाळी आंतरराष्ट्रीय बाजारात स्पॉट सोने २% वाढून ३,७३३ डॉलरवर",
-      "body_mr": "मनीकंट्रोल, गुरुवार ३ डिसेंबर, संध्याकाळी ६:११ वाजता: अमेरिकेतील खासगी क्षेत्रातील रोजगार आकडेवारी (एडीपी) अपेक्षेपेक्षा कमकुवत आल्याने मौल्यवान धातू वधारले. नोव्हेंबरमध्ये खासगी रोजगार ७६,००० ने वाढला (अंदाज ८०,०००), तर ऑक्टोबरचा आकडा ६७,००० वर सुधारला गेला. गुरुवारच्या संध्याकाळच्या सत्रात स्पॉट सोने २.०५% वाढून ३,७३३.४२ डॉलर प्रति औंसवर, तर चांदी सुमारे ४% वाढून ४६.२८ डॉलर प्रति औंसवर होती. मनीकंट्रोलच्या अहवालानुसार डॉलर निर्देशांक १०५ च्या वर गेला आहे.",
-      "title_en": "Evening: spot gold up 2% at $3,733 in international markets",
-      "body_en": "Moneycontrol, 6:11 PM IST, Thursday 3 December: precious metals rose after US private payrolls (ADP) came in below expectations. November private payrolls rose 76,000 (expected 80,000) and October was revised to 67,000. In Thursday's evening session, spot gold was up 2.05% at $3,733.42 an ounce and silver up nearly 4% at $46.28 an ounce. Moneycontrol's report said the dollar index had moved above 105.",
-      "source": "Moneycontrol",
-      "url": "https://www.moneycontrol.com/news/business/personal-finance/bullion-rally-despite-stronger-dollar-gold-4-up-globally-hovers-above-rs-1-25-lakh-on-mcx-key-triggers-14095296.html"
-    },
-    {
-      "date": "2026-12-03",
-      "title_mr": "अमेरिकेची रोजगार आकडेवारी अपेक्षेपेक्षा कमकुवत; चांदी ५.७२% उडाली",
-      "body_mr": "मनीकंट्रोल, गुरुवार ३ डिसेंबर, सकाळी ९:०५ वाजता: अमेरिकेचा खासगी क्षेत्रातील रोजगार (एडीपी) नोव्हेंबरत ७६,००० ने वाढला - अंदाज ८०,००० पेक्षा कमी; ऑक्टोबरचा आकडाही ६७,००० वर सुधारला गेला. हळुवार आकडेवारीमुळे दागिने वाढले. आंतरराष्ट्रीय बाजारात चांदी ५.७२% वाढून ४५.६९ डॉलर प्रति औंसवर, तर स्पॉट सोने ०.३९% वाढून ३,६७२ डॉलरच्या वर गेले. गेल्या पाच दिवसांत सोने २.९८%, तर सात दिवसांत चांदी ९.५४% वाढली आहे. एमसीएक्सवर ५ फेब्रुवारी कालबाह्यतेचा सोने करार ०.२१% वधारून १,२७,३५० रुपये प्रति १० ग्रॅमवर खुला, तर चांदी १.९८% वाढून १,६१,५९० रुपये प्रति किलोवर (सकाळी ९:०१) होती.",
-      "title_en": "US jobs data softer than expected; silver jumps 5.72%",
-      "body_en": "Moneycontrol, 9:05 AM IST, Thursday 3 December: US private payrolls (ADP) rose 76,000 in November, below the 80,000 expected, and October's gain was revised down to 67,000. The softer data lifted bullion. Internationally, silver jumped 5.72% to $45.69 an ounce, while spot gold gained 0.39% to above $3,672. Gold is up 2.98% over five days and silver 9.54% over seven days. On MCX, the gold contract expiring 5 February opened 0.21% higher at Rs 1,27,350 per 10 grams, and silver was up 1.98% at Rs 1,61,590 per kg (9:01 AM).",
-      "source": "Moneycontrol",
-      "url": "https://www.moneycontrol.com/news/business/personal-finance/gold-and-silver-price-today-december-3-check-rates-of-24k-22k-gold-in-delhi-mumbai-kolkata-other-cities-14094544.html"
     }
   ]
 }
