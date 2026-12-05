@@ -1,6 +1,33 @@
 {
-  "updated_at": "2026-12-04T18:28:42+05:30",
+  "updated_at": "2026-12-05T09:33:30+05:30",
   "items": [
+    {
+      "date": "2026-12-05",
+      "title_mr": "अमेरिकेच्या रोजगार आकड्यांनंतर सोने $३,८०० जवळ, चांदी $४६ च्या वर",
+      "body_mr": "गुडरिटर्न्स, शनिवार ५ डिसेंबर, सकाळी ९:२० IST: अमेरिकेत नोव्हेंबरमध्ये अनपेक्षितपणे ६,००० नोकऱ्या कमी झाल्या. बेरोजगारी दर ४% वर आला. या आकड्यांनंतर स्पॉट सोने सुमारे २% वाढून $३,८०० प्रति औंसजवळ गेले आणि स्पॉट चांदी सुमारे १.५% वाढून $४६ प्रति औंसच्या वर गेली. कॉमेक्स सोने १.७% वाढून $३,७९७ प्रति औंसवर बंद झाले. एआय शेअर्समधील विक्रीमुळे सुरक्षित गुंतवणुकीची मागणीही वाढली.",
+      "title_en": "Gold near $3,800, silver above $46 after weak US jobs data",
+      "body_en": "Goodreturns, 9:20 AM IST, Saturday 5 December: US employers unexpectedly cut 6,000 jobs in November, and the unemployment rate eased to 4%. After the data, spot gold rose about 2% to near $3,800 an ounce and spot silver gained about 1.5% to above $46 an ounce. COMEX gold settled 1.7% higher at $3,797 an ounce. A sell-off in AI stocks also lifted safe-haven buying.",
+      "source": "Goodreturns",
+      "url": "https://www.goodreturns.in/news/gold-silver-rates-today-live-on-5-december-2026-mcx-gold-prices-silver-prices-24k-22k-18k-gold-rate-1551661.html"
+    },
+    {
+      "date": "2026-12-05",
+      "title_mr": "शुक्रवारी MCX सोने ₹१,३०,२४२ वर बंद; आज बाजार बंद",
+      "body_mr": "एनडीटीव्ही प्रॉफिट, शनिवार ५ डिसेंबर: MCX वर फेब्रुवारी सोने शुक्रवारच्या सत्रात ०.३३% वाढसह ₹१,३०,२४२ प्रति १० ग्रॅमवर बंद झाले. मार्च चांदी ₹१,६२,३७९ प्रति किलोवर बंद झाली, पण ती अजून सुमारे ०.५% घसरणीत होती. अमेरिकेचे रोजगार आकडे कमकुवत आल्यानंतर आंतरराष्ट्रीय भावांत झालेल्या वाढीमुळे दिवसभरातील घसरणीची मोठी भरपाई झाली. आठवड्याच्या सुट्टीमुळे आज MCX बंद आहे.",
+      "title_en": "MCX gold ends Friday at Rs 1,30,242 per 10g, silver at Rs 1,62,379 per kg; markets shut today",
+      "body_en": "NDTV Profit, Saturday 5 December: on MCX, February gold futures closed Friday's session at Rs 1,30,242 per 10 grams, up about 0.33%, while March silver ended at Rs 1,62,379 per kg, still down about 0.5%. Prices recovered most of the day's losses in the evening after weak US jobs data lifted global bullion. MCX is closed today for the weekly holiday.",
+      "source": "NDTV Profit",
+      "url": "https://www.ndtvprofit.com/markets/gold-rate-today-check-24k-22k-gold-prices-in-mumbai-delhi-chennai-kolkata-bengaluru-on-december-5-12420083"
+    },
+    {
+      "date": "2026-12-05",
+      "title_mr": "आज दिल्लीत २४ कॅरेट सोने ₹१,२७,२९० प्रति १० ग्रॅम",
+      "body_mr": "इंडियन एक्सप्रेस, शनिवार ५ डिसेंबर, सकाळी ८:५३ IST: दिल्लीत प्रति १० ग्रॅम २४ कॅरेट सोने ₹१,२७,२९०, २२ कॅरेट ₹१,१६,६९० आणि १८ कॅरेट ₹९५,५०० आहे. शुक्रवारच्या तुलनेत दर सुमारे ₹१ प्रति ग्रॅम कमी आहेत.",
+      "title_en": "Gold in Delhi today: 24K at Rs 1,27,290 per 10 grams",
+      "body_en": "Indian Express, 8:53 AM IST, Saturday 5 December: in Delhi, per 10 grams, 24-carat gold is Rs 1,27,290, 22-carat is Rs 1,16,690 and 18-carat is Rs 95,500. Rates are about Rs 1 per gram lower than on Friday.",
+      "source": "Indian Express",
+      "url": "https://indianexpress.com/article/india/gold-rate-today-december-5-check-18-22-and-24-carat-gold-prices-in-chennai-mumbai-delhi-kolkata-and-other-cities-10992471/"
+    },
     {
       "date": "2026-12-04",
       "title_mr": "सोने-चांदी जोरदार घसरले: MCX चांदी ५.४६% खाली",
@@ -27,24 +54,6 @@
       "body_en": "Business Standard, 10:54 AM IST, Friday 4 December: gold and silver fell on profit-booking. On MCX, the February 2027 gold contract opened Rs 1,894 lower at Rs 1,27,919 from a previous close of Rs 1,29,813. The March 2027 silver contract opened Rs 4,224 lower at Rs 1,58,900 from Rs 1,63,124. On Comex, gold was at $3,733.80 and silver at $45.08.",
       "source": "Business Standard",
       "url": "https://www.business-standard.com/markets/commodities/gold-silver-prices-retreat-from-higher-levels-amid-profit-booking-126120400258_1.html"
-    },
-    {
-      "date": "2026-12-04",
-      "title_mr": "आजचे दिल्लीतील सोन्याचे भाव: २४ कॅरेट ₹१,३०,०९० (१० ग्रॅम)",
-      "body_mr": "मनीकंट्रोल लाइव्ह, शुक्रवार ४ डिसेंबर, सकाळी ९:०७ पर्यंत: दिल्लीत प्रति १० ग्रॅम २४ कॅरेट सोने ₹१,३०,०९०, २२ कॅरेट ₹१,१९,२६० आणि १८ कॅरेट ₹९७,६१० आहे. चेन्नईमध्ये २४ कॅरेट ₹१,२९,९४०, २२ कॅरेट ₹१,१९,११० आणि १८ कॅरेट ₹९७,४६० आहे. अहमदाबाद-वडोदरामध्ये २४ कॅरेट ₹१,२९,९९० आहे.",
-      "title_en": "Gold in Delhi today: 24K at Rs 1,30,090 per 10 grams",
-      "body_en": "Moneycontrol live blog, as of 9:07 AM IST, Friday 4 December: in Delhi, per 10 grams, 24K gold is Rs 1,30,090, 22K is Rs 1,19,260 and 18K is Rs 97,610. In Chennai, 24K is Rs 1,29,940, 22K Rs 1,19,110 and 18K Rs 97,460. In Ahmedabad and Vadodara, 24K is Rs 1,29,990.",
-      "source": "Moneycontrol",
-      "url": "https://www.moneycontrol.com/news/business/personal-finance/gold-rate-today-silver-rate-today-mcx-gold-price-mcx-silver-price-liveblog-14095614.html"
-    },
-    {
-      "date": "2026-12-04",
-      "title_mr": "सोने सुरक्षित गुंतवणूक म्हणून मजबूत; भाव सुमारे $३,७३५",
-      "body_mr": "मनीकंट्रोल, शुक्रवार ४ डिसेंबर, सकाळी ७:२० IST: बिटकॉइन आणि इतर क्रिप्टोकरन्सीमध्ये मोठी घसरण झाल्यानंतर गुंतवणूकदार सुरक्षित पर्यायांकडे वळले आणि सोन्याने वाढ टिकवली. सोने सुमारे $३,७३५ प्रति औंसवर होते.",
-      "title_en": "Gold holds gains as safe-haven demand rises; near $3,735",
-      "body_en": "Moneycontrol, 7:20 AM IST, Friday 4 December: gold held its gains as traders moved to haven assets after a sell-off in Bitcoin and other cryptocurrencies. Bullion traded near $3,735 an ounce.",
-      "source": "Moneycontrol",
-      "url": "https://www.moneycontrol.com/news/business/commodities/commodity-corner-oil-steadies-on-us-iran-tensions-gold-holds-gains-on-safe-haven-demand-14095538.html"
     }
   ]
 }
