@@ -1,6 +1,15 @@
 {
-  "updated_at": "2026-12-09T09:29:43+05:30",
+  "updated_at": "2026-12-09T18:28:33+05:30",
   "items": [
+    {
+      "date": "2026-12-09",
+      "title_mr": "MCX वर सोने ₹१.३० लाखांच्या खाली, चांदी ₹१.६० लाखांच्या खाली",
+      "body_mr": "कॅपिटल मार्केट, बुधवार ९ डिसेंबर, दुपारी २:३७ IST: MCX वर फेब्रुवारी सोन्याचे वायदे ₹१,३०,००० प्रति १० ग्रॅमच्या खाली, तर मार्च चांदीचे वायदे ₹१,६०,००० प्रति किलोच्या खाली घसरले. आशियाई व्यवहारात सोन्याचे वायदे सुमारे $३,८०० प्रति औंसवर स्थिर ते किंचित खाली होते. डॉलर निर्देशांक सुमारे १०४.४ वर होता. न्यूझीलंडच्या रिझर्व्ह बँकेने मुख्य व्याजदर ०.२५ टक्क्याने वाढवून ३% केला.",
+      "title_en": "MCX gold slips below Rs 1.30 lakh, silver below Rs 1.60 lakh",
+      "body_en": "Capital Market, 2:37 PM IST, Wednesday 9 December: on MCX, February gold futures slipped below Rs 1,30,000 per 10 grams and March silver futures fell below Rs 1,60,000 per kg. Gold futures were flat to slightly lower near $3,800 an ounce in Asian trading. The dollar index was near 104.4. The Reserve Bank of New Zealand raised its official cash rate by 25 basis points to 3%.",
+      "source": "Capital Market",
+      "url": "https://capitalmarket.com/markets/news/live-news/gold-edges-lower-in-cautious-trade;-mcx-slips-below-1-30-lakh/1753909"
+    },
     {
       "date": "2026-12-09",
       "title_mr": "फेड निर्णयापूर्वी MCX वर सोने-चांदी कमकुवत उघडले",
@@ -18,24 +27,6 @@
       "body_en": "Mint, 9:22 AM IST, Wednesday 9 December: in Delhi, per 10 grams, 24K gold is Rs 1,29,420 and 22K is Rs 1,18,635. 999 fine silver is Rs 1,58,040 per kg.",
       "source": "Mint",
       "url": "https://www.livemint.com/money/personal-finance/gold-silver-prices-today-9-december-check-retail-rates-of-24k-22k-gold-999-silver-in-delhi-mumbai-and-kolkata-11796692648428.html"
-    },
-    {
-      "date": "2026-12-08",
-      "title_mr": "MCX संध्याकाळ: जानेवारी सोने ०.३८% वर, मार्च चांदी १.१६% वर",
-      "body_mr": "एनडीटीव्ही प्रॉफिट लाइव्ह, मंगळवार ८ डिसेंबर, संध्याकाळी ५:०० IST: MCX वर जानेवारी सोन्याचे वायदे ०.३८% वाढून ₹१,२८,९७९ प्रति १० ग्रॅमवर, तर मार्च चांदीचे वायदे १.१६% वाढून ₹१,५९,८५१ प्रति किलोवर कारोबार करत होते.",
-      "title_en": "MCX evening: January gold up 0.38%, March silver up 1.16%",
-      "body_en": "NDTV Profit live, 5:00 PM IST, Tuesday 8 December: on MCX, January gold futures were up 0.38% at Rs 1,28,979 per 10 grams, while March silver futures were up 1.16% at Rs 1,59,851 per kg.",
-      "source": "NDTV Profit",
-      "url": "https://www.ndtvprofit.com/markets/gold-and-silver-rates-today-live-updates-december-8-check-18k-24k-22k-gold-prices-in-mumbai-chennai-and-other-cities-12432296"
-    },
-    {
-      "date": "2026-12-08",
-      "title_mr": "चीनच्या केंद्रीय बँकेची सोने खरेदी: सलग २५ वा महिना",
-      "body_mr": "एनडीटीव्ही प्रॉफिट, मंगळवार ८ डिसेंबर: चीनची केंद्रीय बँक (पीपल्स बँक ऑफ चायना) नोव्हेंबरमध्ये १९.९ टन सोने खरेदी करून सलग २५ व्या महिन्यात खरेदी करत आहे. तिचा एकूण साठा २,४५५.३ टनांवर पोहोचला आहे.",
-      "title_en": "China's central bank buys gold for 25th straight month",
-      "body_en": "NDTV Profit, Tuesday 8 December: the People's Bank of China added 19.9 tonnes of gold to its reserves in November, a 25th consecutive month of buying, taking its total holdings to 2,455.3 tonnes.",
-      "source": "NDTV Profit",
-      "url": "https://www.ndtvprofit.com/markets/gold-rebounds-silver-shines-yellow-metal-above-rs-1-30-000-white-metal-jumps-by-rs-3-200-ahead-of-us-fed-policy-12432271"
     }
   ]
 }
